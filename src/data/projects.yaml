@@ -4,7 +4,7 @@
 - id: football-the-board-game
   name: "Football: The Board Game"
   summary: "A game that simulates, and abstracts, the sport of football and its strategy."
-  url: https://football.nathanieltnelson1.workers.dev/
+  url: https://football.nathanieltnelson1.workers.dev/request-access
   featured: true
 
 - id: cyber-research-watchlist
